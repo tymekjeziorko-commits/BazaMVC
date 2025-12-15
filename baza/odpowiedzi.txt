@@ -1,0 +1,8 @@
+1.
+EDT wszystkie operacje Swing na komponentach GUI muszą być wykonywane w tym wątku.
+2.
+Takie zapytanie może trwać w nieskończoność.
+3.
+Done()
+4.
+Metoda doInBackground() jest wykonywana poza EDT
